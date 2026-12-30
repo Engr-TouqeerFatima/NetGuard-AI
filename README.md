@@ -58,6 +58,9 @@ streamlit run app.py
 
 The project explores machine learning applications in network intrusion detection using the historical KDD Cup 1999 benchmark dataset. It is an educational research prototype, not a production-grade security monitoring solution.
 
+## Application Preview
+
+![NetGuard AI Dashboard](netguard-ai-dashboard.png)
 ## Author
 
 **Touqeer Fatima Langah**  

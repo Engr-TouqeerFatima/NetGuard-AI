@@ -19,7 +19,8 @@ def load_model():
         "netguard_model.pkl"
     )
     return joblib.load(model_path)
-    model = load_model()
+
+model = load_model()
 
 
 

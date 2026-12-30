@@ -54,39 +54,45 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## 📸 Application Screenshots
+## 📸 Project Screenshots
 
-Explore the NetGuard AI interface, dataset processing, feature selection, Random Forest model, and prediction results.
+### 01. NetGuard AI Homepage
+![NetGuard AI Homepage](screenshots/01-netguard-homepage.png)
 
-### 1. NetGuard AI Homepage
-![NetGuard AI Homepage](https://raw.githubusercontent.com/Engr-TouqeerFatima/NetGuard-AI/main/screenshots/01-netguard-homepage.png)
+### 02. Project Overview
+![Project Overview](screenshots/02-project-overview.png)
 
-### 2. Dataset Classification
-![Dataset Classification](https://raw.githubusercontent.com/Engr-TouqeerFatima/NetGuard-AI/main/screenshots/02-dataset-classification.png)
+### 03. 31 Selected Features
+![Feature Selection](screenshots/03-31-feature-selection.png)
 
-### 3. Prediction Results
-![Prediction Results](https://raw.githubusercontent.com/Engr-TouqeerFatima/NetGuard-AI/main/screenshots/03-prediction-results.png)
+### 04. Data Classification
+![Data Classification](screenshots/04-data-classification.png)
 
-### 4. Model Analysis
-![Model Analysis](https://raw.githubusercontent.com/Engr-TouqeerFatima/NetGuard-AI/main/screenshots/04-model-analysis.png)
+### 05. Random Forest Model
+![Random Forest Model](screenshots/05-random-forest-model.png)
 
-### 5. Performance Visualization
-![Performance Visualization](https://raw.githubusercontent.com/Engr-TouqeerFatima/NetGuard-AI/main/screenshots/05-performance-visualization.png)
+### 06. Model Training
+![Model Training](screenshots/06-model-training.png)
 
-### 6. Feature Selection
-![Feature Selection](https://raw.githubusercontent.com/Engr-TouqeerFatima/NetGuard-AI/main/screenshots/06-feature-selection.png)
+### 07. Prediction Results
+![Prediction Results](screenshots/07-prediction-results.png)
 
-### 7. Application Interface
-![Application Interface](https://raw.githubusercontent.com/Engr-TouqeerFatima/NetGuard-AI/main/screenshots/07-application-interface.png)
+### 08. Traffic Analysis
+![Traffic Analysis](screenshots/08-analysis-results.png)
 
-### 8. Model Training
-![Model Training](https://raw.githubusercontent.com/Engr-TouqeerFatima/NetGuard-AI/main/screenshots/08-model-training.png)
+### 09. Visualization Chart
+![Visualization Chart](screenshots/09-visualization-chart.png)
 
-### 9. Project Overview
-![Project Overview](https://raw.githubusercontent.com/Engr-TouqeerFatima/NetGuard-AI/main/screenshots/09-project-overview.png)
+### 10. Additional Preview
+![Additional Preview](screenshots/10-additional-preview.png)
 
-### 10. Random Forest Model
-![Random Forest Model](https://raw.githubusercontent.com/Engr-TouqeerFatima/NetGuard-AI/main/screenshots/10-random-forest-model.png)
+
+
+
+
+
+
+
 
 
 

@@ -54,6 +54,40 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+## 📸 Application Screenshots
+
+Explore the NetGuard AI application interface, data processing workflow, machine learning model, and prediction results.
+
+### 1. Application Homepage
+![NetGuard AI Homepage](./screenshots/01-netguard-homepage.png)
+
+### 2. Dataset Classification
+![Dataset Classification](./screenshots/02-dataset-classification.png)
+
+### 3. Prediction Results
+![Prediction Results](./screenshots/03-prediction-results.png)
+
+### 4. Model Analysis
+![Model Analysis](./screenshots/04-model-analysis.png)
+
+### 5. Performance Visualization
+![Performance Visualization](./screenshots/05-performance-visualization.png)
+
+### 6. Feature Selection
+![Feature Selection](./screenshots/06-feature-selection.png)
+
+### 7. Application Interface
+![Application Interface](./screenshots/07-application-interface.png)
+
+### 8. Model Training
+![Model Training](./screenshots/08-model-training.png)
+
+### 9. Project Overview
+![Project Overview](./screenshots/09-project-overview.png)
+
+### 10. Random Forest Model
+![Random Forest Model](./screenshots/10-random-forest-model.png)
+
 ## Research Scope
 
 The project explores machine learning applications in network intrusion detection using the historical KDD Cup 1999 benchmark dataset. It is an educational research prototype, not a production-grade security monitoring solution.
